@@ -331,53 +331,256 @@ Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan di
 
 ## Evidencias
 
-<img width="1550" height="878" alt="2 1-clonar-repositorio" src="https://github.com/user-attachments/assets/5a7aeb91-c8b3-44ce-a55c-14e4b49e148c" />
-<img width="1550" height="878" alt="2 2-estructura-archivos" src="https://github.com/user-attachments/assets/4a9d79bb-cf0b-42a8-bbd2-df239bfd3a36" />
-<img width="1550" height="878" alt="2 2-vscode-proyecto" src="https://github.com/user-attachments/assets/911d866c-df60-4864-9b0a-ae5e7ec7670a" />
-<img width="1536" height="864" alt="desktop" src="https://github.com/user-attachments/assets/d8e9f038-2868-4ee3-afa5-f8e5b5bed18a" />
-<img width="878" height="480" alt="Screenshot 2026-12-02 075852" src="https://github.com/user-attachments/assets/f330f2fd-c3a8-4249-a5e2-ff03e42b1e29" />
-<img width="1533" height="718" alt="Screenshot 2026-12-02 090718" src="https://github.com/user-attachments/assets/d02c3c22-b1b7-4ca3-9af5-c0dec1d9b4f3" />
-<img width="1337" height="532" alt="Screenshot 2026-12-02 090815" src="https://github.com/user-attachments/assets/689a841e-90f4-486c-be0d-ca7fb3b0bfed" />
-<img width="1327" height="848" alt="Screenshot 2026-12-02 091102" src="https://github.com/user-attachments/assets/9c98516e-1a5c-4fbf-848b-df7d33647d87" />
-<img width="1341" height="738" alt="Screenshot 2026-12-02 091410" src="https://github.com/user-attachments/assets/73e82ab8-d882-40fa-8266-0d59a687c2f2" />
-<img width="1257" height="266" alt="Screenshot 2026-12-02 091609" src="https://github.com/user-attachments/assets/02ab39f1-681a-4634-bfd8-dbd4d34f9aa9" />
-<img width="1915" height="1015" alt="Screenshot 2026-12-02 091628" src="https://github.com/user-attachments/assets/5229fa21-8fbd-4901-849e-6d55e35f94e9" />
-<img width="1208" height="788" alt="Screenshot 2026-12-02 092635" src="https://github.com/user-attachments/assets/05cf8f11-f70a-4ad9-a1a2-7764bb92eec9" />
-<img width="1225" height="627" alt="Screenshot 2026-12-02 093254" src="https://github.com/user-attachments/assets/90a51c0b-7e0b-48fe-adfd-bfcc9ec79e08" />
-<img width="1187" height="718" alt="Screenshot 2026-12-02 094503" src="https://github.com/user-attachments/assets/4a79a6e8-8887-4bd4-a382-d6d73588ccaf" />
-<img width="712" height="382" alt="Screenshot 2026-12-02 094510" src="https://github.com/user-attachments/assets/bb174c13-31b5-4854-8c68-a23a22badbef" />
-<img width="758" height="365" alt="Screenshot 2026-12-02 094515" src="https://github.com/user-attachments/assets/610e8150-397f-4eca-989a-b686734d8107" />
-<img width="1917" height="923" alt="Screenshot 2026-12-02 094527" src="https://github.com/user-attachments/assets/2524dd0f-863d-4be4-909c-a12cf1ac65f9" />
+Las capturas existentes se organizaron por fase. En cada paso se describe qué se realizó, para qué se hizo, cómo se interpretó el resultado y qué se verificó.
 
-<img width="1205" height="527" alt="Screenshot 2026-12-02 094620" src="https://github.com/user-attachments/assets/be097251-f356-4f2e-ba25-2bc06e5289b0" />
-<img width="1917" height="925" alt="Screenshot 2026-12-02 094629" src="https://github.com/user-attachments/assets/9be399c1-b4de-4c17-81b8-65d28ab9d192" />
-<img width="1296" height="395" alt="Screenshot 2026-12-02 094758" src="https://github.com/user-attachments/assets/49127ef4-c801-4d37-8aa4-bd7ddd40c13a" />
+### Fase 1. Crear la base de datos en Oracle Cloud
 
-<img width="1222" height="266" alt="Screenshot 2026-12-02 094806" src="https://github.com/user-attachments/assets/f601ba9c-af02-48ba-814f-aee3fb53cfb2" />
+#### 1.1. Crear la instancia Autonomous Database
 
-<img width="1301" height="237" alt="Screenshot 2026-12-02 094810" src="https://github.com/user-attachments/assets/d85a241e-d02c-44f5-b6f3-5200c6b0e096" />
-<img width="1917" height="925" alt="Screenshot 2026-12-02 095019" src="https://github.com/user-attachments/assets/5c255661-fcd4-4647-89ee-5f2af0525e4b" />
-<img width="1917" height="925" alt="Screenshot 2026-12-02 095019" src="https://github.com/user-attachments/assets/8ee7239e-b249-4643-af0b-ddbbc109de26" />
-<img width="1802" height="415" alt="Screenshot 2026-12-02 095126" src="https://github.com/user-attachments/assets/ed9a2b4c-ab50-43c8-83c8-daa8d7f3b20b" />
-<img width="1917" height="938" alt="Screenshot 2026-12-02 095221" src="https://github.com/user-attachments/assets/167d6f8e-09ab-40bd-af51-154e7d6f6439" />
-<img width="790" height="812" alt="Screenshot 2026-12-02 095233" src="https://github.com/user-attachments/assets/4df1ff6d-4df7-424f-b561-29ca03b727ed" />
-<img width="840" height="546" alt="Screenshot 2026-12-02 095342" src="https://github.com/user-attachments/assets/25ff8da9-46c2-40ea-8d4a-074d9f4be18e" />
-<img width="840" height="546" alt="Screenshot 2026-12-02 095342" src="https://github.com/user-attachments/assets/cfec8def-63be-4778-a35c-4896373e1f53" />
-<img width="840" height="546" alt="Screenshot 2026-12-02 095342" src="https://github.com/user-attachments/assets/8bf676ae-d26c-4a93-b07b-baecf101177d" />
-<img width="1363" height="487" alt="Screenshot 2026-12-02 095612" src="https://github.com/user-attachments/assets/5e9654f5-ab1c-4b0d-9dea-dbe535ccf86b" />
-<img width="1142" height="265" alt="Screenshot 2026-12-02 095735" src="https://github.com/user-attachments/assets/b636e035-2644-4133-ad5e-d57ebdc10187" />
-<img width="1142" height="265" alt="Screenshot 2026-12-02 095735" src="https://github.com/user-attachments/assets/b9da4ff7-47a4-45a6-9bb7-abf16ab6cd54" />
-<img width="1142" height="265" alt="Screenshot 2026-12-02 095735" src="https://github.com/user-attachments/assets/ce9a6026-d00c-476a-95ef-d5140c570498" />
+- **Procedimiento y propósito:** Se ingresó a OCI, se abrió Autonomous Database y se configuró la instancia EcoRed con el tipo de carga indicado. El propósito fue disponer de una base de datos administrada en la nube para almacenar empresas y materiales.
+- **Interpretación del resultado:** La instancia en estado Available indica que está lista para configurarse y recibir conexiones.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
 
-<img width="1208" height="128" alt="Screenshot 2026-12-02 100136" src="https://github.com/user-attachments/assets/3863ac83-86b2-4c2c-8a8f-51d46d68c42d" />
-<img width="167" height="388" alt="Screenshot 2026-12-02 111544" src="https://github.com/user-attachments/assets/f3444b65-41ea-4dea-b24f-e37c7a932233" />
-<img width="1911" height="1035" alt="Screenshot 2026-12-02 112819" src="https://github.com/user-attachments/assets/791a3b76-aca1-4023-9fa5-03b0c5d26fb9" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-02 112830" src="https://github.com/user-attachments/assets/ccd2b3bb-caf3-47fe-a950-40caed91c31c" />
-<img width="1550" height="878" alt="term_test" src="https://github.com/user-attachments/assets/bda7f7bb-776c-459d-81c2-a8587be91200" />
-<img width="1550" height="878" alt="term_test2" src="https://github.com/user-attachments/assets/b8f2ef06-b105-48ed-b9fe-197f45f0cd72" />
-<img width="1550" height="878" alt="term_test3" src="https://github.com/user-attachments/assets/d32cb017-5a7b-4bd4-801b-7296cce39261" />
-<img width="1550" height="878" alt="vscode_test" src="https://github.com/user-attachments/assets/ef6644da-210c-4c80-8d6a-e350586a7cfc" />
+#### 1.2. Configurar el acceso TLS
 
+- **Procedimiento y propósito:** Se revisó la configuración de red y autenticación para habilitar TLS sin wallet y mantener el acceso restringido a las direcciones autorizadas. El propósito fue permitir una conexión cifrada entre Python y Oracle.
+- **Interpretación del resultado:** La configuración permite usar el descriptor TLS. Se debe comprobar que la instancia esté disponible y que la regla de red permita el acceso.
+- **Dificultades, causa, solución y verificación:** Si la conexión no está disponible, se debe revisar el estado de la instancia, la IP autorizada y la opción de autenticación TLS antes de continuar.
+
+#### 1.3. Crear el usuario ECORED
+
+- **Procedimiento y propósito:** Desde Database Actions se ejecutaron las sentencias SQL para crear ECORED y asignarle permisos de sesión y creación de tablas. El propósito fue separar el usuario de la aplicación del administrador ADMIN.
+- **Interpretación del resultado:** La ejecución correcta confirma que el usuario y sus permisos quedaron creados.
+- **Dificultades, causa, solución y verificación:** Si Oracle rechaza la sentencia, se debe comprobar que se esté conectado como ADMIN y que la contraseña cumpla las condiciones indicadas en el taller.
+
+#### 1.4. Habilitar Web Access
+
+- **Procedimiento y propósito:** En Database Users se localizó ECORED, se activó Web Access y se guardó la configuración. El propósito fue permitir que ECORED accediera a Database Actions para ejecutar SQL.
+- **Interpretación del resultado:** La indicación REST Enabled y la URL disponible confirman que el acceso web quedó habilitado.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 1.5. Conectarse como ECORED
+
+- **Procedimiento y propósito:** Se cerró la sesión de ADMIN, se abrió el acceso de ECORED y se ejecutó SELECT USER FROM DUAL. El propósito fue realizar las operaciones del taller dentro del esquema de la aplicación.
+- **Interpretación del resultado:** El resultado ECORED confirma que la sesión utiliza el usuario correcto.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 1.6. Crear las tablas
+
+- **Procedimiento y propósito:** En la sesión ECORED se ejecutó el script SQL para crear EMPRESAS y MATERIALES, con claves primarias y una clave foránea. El propósito fue establecer la estructura relacional que utiliza la aplicación.
+- **Interpretación del resultado:** La ejecución sin errores confirma que Oracle creó las tablas y restricciones.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 1.7. Verificar las tablas
+
+- **Procedimiento y propósito:** Se consultaron EMPRESAS y MATERIALES y se revisó USER_TABLES para confirmar que ambas pertenecieran al esquema conectado. El propósito fue validar la estructura antes de conectar el backend.
+- **Interpretación del resultado:** Las tablas deben aparecer en el esquema ECORED. Que las consultas iniciales no devuelvan filas es normal porque aún no se han registrado datos.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+
+### Fase 2. Clonar el código fuente
+
+#### 2.1. Clonar el repositorio
+
+- **Procedimiento y propósito:** Se ejecutó git clone con la dirección del repositorio del proyecto y luego se ingresó a la carpeta creada. El propósito fue obtener una copia local del código fuente.
+- **Interpretación del resultado:** La carpeta del proyecto quedó disponible localmente para abrirla y configurarla en VS Code.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 2.2. Identificar los archivos
+
+- **Procedimiento y propósito:** Se abrió el proyecto en VS Code y se reconocieron la carpeta frontend y los archivos del backend, dependencias y configuración. El propósito fue identificar qué componente contiene la interfaz y cuál realiza la conexión con Oracle.
+- **Interpretación del resultado:** La estructura observada corresponde a la organización descrita en el taller.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+
+### Fase 3. Configurar la conexión a Oracle
+
+#### 3.1. Obtener la cadena de conexión TLS
+
+- **Procedimiento y propósito:** En OCI se consultó Database connection, se seleccionó autenticación TLS y se copió el descriptor del servicio indicado para la aplicación. El propósito fue obtener los datos que Python necesita para comunicarse con Autonomous Database sin wallet.
+- **Interpretación del resultado:** El descriptor permite configurar DB_DSN. Debe copiarse completo, en una sola línea y sin publicarlo.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 3.2. Crear el archivo de variables de entorno
+
+- **Procedimiento y propósito:** Se copió .env.example como .env y se configuraron DB_USER, DB_PASSWORD y DB_DSN con los valores del entorno. El propósito fue mantener las credenciales y el descriptor fuera del código fuente.
+- **Interpretación del resultado:** La aplicación puede leer los parámetros desde las variables de entorno. El archivo .env debe permanecer privado y no debe subirse al repositorio.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+
+### Fase 4. Ejecutar y probar desde VS Code
+
+#### 4.1. Instalar las dependencias
+
+- **Procedimiento y propósito:** Se creó el entorno virtual de Python 3.12 y se instalaron los paquetes de requirements.txt. El propósito fue preparar las librerías necesarias para ejecutar Flask y conectarse a Oracle.
+- **Interpretación del resultado:** La instalación completada permite ejecutar el backend con el intérprete del entorno virtual.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 4.2. Ejecutar el backend
+
+- **Procedimiento y propósito:** Se inició app.py desde la terminal y se consultó el endpoint /api/estado en el navegador. El propósito fue comprobar que Flask iniciara y que la conexión con Oracle estuviera operativa.
+- **Interpretación del resultado:** La respuesta con esquema ECORED y estado ok confirma que el backend responde y reconoce el esquema configurado.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 4.3. Registrar una empresa
+
+- **Procedimiento y propósito:** Desde la interfaz web se diligenciaron los datos de una empresa de prueba y se guardó el formulario. El propósito fue comprobar la inserción de empresas desde la aplicación.
+- **Interpretación del resultado:** La empresa registrada puede verificarse posteriormente mediante una consulta SQL en Oracle.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 4.4. Registrar un material
+
+- **Procedimiento y propósito:** Se seleccionó la empresa registrada y se diligenciaron tipo de material, cantidad, unidad y ubicación. El propósito fue probar el registro de materiales y su asociación con una empresa existente.
+- **Interpretación del resultado:** El registro correcto demuestra que la aplicación puede guardar materiales relacionados con una empresa.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 4.5. Verificar la información en Oracle
+
+- **Procedimiento y propósito:** Se ejecutaron consultas sobre EMPRESAS y MATERIALES y una consulta JOIN para revisar la relación entre las tablas. El propósito fue comprobar directamente en la base de datos que los datos enviados desde la aplicación se persistieran.
+- **Interpretación del resultado:** Los registros y la relación devueltos por Oracle confirman la comunicación entre interfaz, backend y base de datos.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+
+### Fase 5. Construir y ejecutar el contenedor Docker
+
+#### 5.1. Crear el Dockerfile
+
+- **Procedimiento y propósito:** Se definió la imagen base de Python, el directorio de trabajo, la instalación de dependencias, la copia del backend y frontend y el comando de inicio. El propósito fue describir cómo empaquetar la aplicación en una imagen reproducible.
+- **Interpretación del resultado:** El Dockerfile contiene las instrucciones necesarias para construir la imagen.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 5.2. Construir la imagen
+
+- **Procedimiento y propósito:** Se ejecutó docker build con la etiqueta ecored-oracle:v1 y se revisó el listado de imágenes. El propósito fue generar una imagen con el código y las dependencias.
+- **Interpretación del resultado:** La imagen aparece en Docker Desktop y en el listado de Docker, por lo que quedó disponible para crear el contenedor.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 5.3. Ejecutar el contenedor
+
+- **Procedimiento y propósito:** Se inició el contenedor con el mapeo del puerto local y el archivo .env para suministrar las variables de conexión. El propósito fue ejecutar la aplicación aislada en Docker sin incorporar credenciales dentro de la imagen.
+- **Interpretación del resultado:** El contenedor en estado activo indica que Docker pudo iniciarlo. La aplicación debe responder en el puerto local configurado.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 5.4. Probar la aplicación en Docker
+
+- **Procedimiento y propósito:** Se abrió la aplicación desde el navegador utilizando el puerto publicado y se realizaron pruebas de consulta y registro. El propósito fue verificar que la versión contenerizada funcionara y pudiera conectarse con Oracle.
+- **Interpretación del resultado:** La interfaz disponible y las operaciones de registro confirman que el contenedor atiende las solicitudes y se comunica con la base de datos.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+#### 5.5. Comprobar la persistencia
+
+- **Procedimiento y propósito:** Se detuvo y volvió a iniciar el contenedor y se consultó nuevamente la aplicación. El propósito fue comprobar que los datos persistieran aunque el proceso del contenedor se detuviera y reiniciara.
+- **Interpretación del resultado:** Los registros continúan disponibles porque se almacenan en Autonomous Database y no únicamente dentro del contenedor.
+- **Dificultades, causa, solución y verificación:** No se documentó un error adicional en este paso. Se comprobó el resultado antes de continuar.
+
+
+### Dificultad encontrada y solución aplicada
+
+Durante la configuración de la conexión desde Docker se presentó el error **ORA-01017**, relacionado con credenciales de inicio de sesión no válidas. Al revisar las variables de entorno se identificó que la contraseña estaba llegando al contenedor con comillas externas incluidas, por lo que el valor recibido no coincidía con el configurado en Oracle.
+
+La solución fue corregir el valor en el archivo .env, dejar la contraseña sin comillas externas, recrear el contenedor para que tomara las variables corregidas y volver a probar la conexión. La verificación se realizó al comprobar que la aplicación pudo conectarse y responder correctamente desde el contenedor. Por seguridad, no se incluye la contraseña ni el descriptor de conexión.
+
+### Uso de inteligencia artificial
+
+Se utilizó ChatGPT como apoyo para comprender la configuración de Oracle Autonomous Database, la conexión TLS desde Python, la ejecución de la aplicación y el uso de Docker. Ante el error ORA-01017, se consultó cómo revisar las variables de entorno y se identificó el problema de las comillas externas en la contraseña.
+
+Las sugerencias se aplicaron en el entorno local y se verificaron ejecutando los comandos, consultando el endpoint de estado, probando los formularios y revisando los registros directamente en Oracle. La inteligencia artificial se utilizó como apoyo; la ejecución y validación de los resultados se realizaron en el entorno del taller.
+
+### Capturas organizadas por fase
+
+#### Fase 1. Preparación de Oracle Autonomous Database
+
+![desktop](https://github.com/user-attachments/assets/d8e9f038-2868-4ee3-afa5-f8e5b5bed18a)
+
+![Screenshot 2026-12-02 075852](https://github.com/user-attachments/assets/f330f2fd-c3a8-4249-a5e2-ff03e42b1e29)
+
+![Screenshot 2026-12-02 090718](https://github.com/user-attachments/assets/d02c3c22-b1b7-4ca3-9af5-c0dec1d9b4f3)
+
+![Screenshot 2026-12-02 090815](https://github.com/user-attachments/assets/689a841e-90f4-486c-be0d-ca7fb3b0bfed)
+
+![Screenshot 2026-12-02 091102](https://github.com/user-attachments/assets/9c98516e-1a5c-4fbf-848b-df7d33647d87)
+
+![Screenshot 2026-12-02 091410](https://github.com/user-attachments/assets/73e82ab8-d882-40fa-8266-0d59a687c2f2)
+
+![Screenshot 2026-12-02 091609](https://github.com/user-attachments/assets/02ab39f1-681a-4634-bfd8-dbd4d34f9aa9)
+
+![Screenshot 2026-12-02 091628](https://github.com/user-attachments/assets/5229fa21-8fbd-4901-849e-6d55e35f94e9)
+
+![Screenshot 2026-12-02 092635](https://github.com/user-attachments/assets/05cf8f11-f70a-4ad9-a1a2-7764bb92eec9)
+
+![Screenshot 2026-12-02 093254](https://github.com/user-attachments/assets/90a51c0b-7e0b-48fe-adfd-bfcc9ec79e08)
+
+![Screenshot 2026-12-02 094503](https://github.com/user-attachments/assets/4a79a6e8-8887-4bd4-a382-d6d73588ccaf)
+
+![Screenshot 2026-12-02 094510](https://github.com/user-attachments/assets/bb174c13-31b5-4854-8c68-a23a22badbef)
+
+![Screenshot 2026-12-02 094515](https://github.com/user-attachments/assets/610e8150-397f-4eca-989a-b686734d8107)
+
+![Screenshot 2026-12-02 094527](https://github.com/user-attachments/assets/2524dd0f-863d-4be4-909c-a12cf1ac65f9)
+
+![Screenshot 2026-12-02 094620](https://github.com/user-attachments/assets/be097251-f356-4f2e-ba25-2bc06e5289b0)
+
+![Screenshot 2026-12-02 094629](https://github.com/user-attachments/assets/9be399c1-b4de-4c17-81b8-65d28ab9d192)
+
+![Screenshot 2026-12-02 094758](https://github.com/user-attachments/assets/49127ef4-c801-4d37-8aa4-bd7ddd40c13a)
+
+![Screenshot 2026-12-02 094806](https://github.com/user-attachments/assets/f601ba9c-af02-48ba-814f-aee3fb53cfb2)
+
+![Screenshot 2026-12-02 094810](https://github.com/user-attachments/assets/d85a241e-d02c-44f5-b6f3-5200c6b0e096)
+
+![Screenshot 2026-12-02 095019](https://github.com/user-attachments/assets/5c255661-fcd4-4647-89ee-5f2af0525e4b)
+
+![Screenshot 2026-12-02 095019](https://github.com/user-attachments/assets/8ee7239e-b249-4643-af0b-ddbbc109de26)
+
+![Screenshot 2026-12-02 095126](https://github.com/user-attachments/assets/ed9a2b4c-ab50-43c8-83c8-daa8d7f3b20b)
+
+![Screenshot 2026-12-02 095221](https://github.com/user-attachments/assets/167d6f8e-09ab-40bd-af51-154e7d6f6439)
+
+![Screenshot 2026-12-02 095233](https://github.com/user-attachments/assets/4df1ff6d-4df7-424f-b561-29ca03b727ed)
+
+#### Fase 2. Clonación y reconocimiento del proyecto
+
+![2 1-clonar-repositorio](https://github.com/user-attachments/assets/5a7aeb91-c8b3-44ce-a55c-14e4b49e148c)
+
+![2 2-estructura-archivos](https://github.com/user-attachments/assets/4a9d79bb-cf0b-42a8-bbd2-df239bfd3a36)
+
+![2 2-vscode-proyecto](https://github.com/user-attachments/assets/911d866c-df60-4864-9b0a-ae5e7ec7670a)
+
+#### Fase 3. Configuración de la conexión TLS
+
+![Screenshot 2026-12-02 095342](https://github.com/user-attachments/assets/25ff8da9-46c2-40ea-8d4a-074d9f4be18e)
+
+![Screenshot 2026-12-02 095342](https://github.com/user-attachments/assets/cfec8def-63be-4778-a35c-4896373e1f53)
+
+![Screenshot 2026-12-02 095342](https://github.com/user-attachments/assets/8bf676ae-d26c-4a93-b07b-baecf101177d)
+
+![Screenshot 2026-12-02 095612](https://github.com/user-attachments/assets/5e9654f5-ab1c-4b0d-9dea-dbe535ccf86b)
+
+![Screenshot 2026-12-02 095735](https://github.com/user-attachments/assets/b636e035-2644-4133-ad5e-d57ebdc10187)
+
+![Screenshot 2026-12-02 095735](https://github.com/user-attachments/assets/b9da4ff7-47a4-45a6-9bb7-abf16ab6cd54)
+
+![Screenshot 2026-12-02 095735](https://github.com/user-attachments/assets/ce9a6026-d00c-476a-95ef-d5140c570498)
+
+![Screenshot 2026-12-02 100136](https://github.com/user-attachments/assets/3863ac83-86b2-4c2c-8a8f-51d46d68c42d)
+
+#### Fase 4. Ejecución y validación desde VS Code
+
+![Screenshot 2026-12-02 111544](https://github.com/user-attachments/assets/f3444b65-41ea-4dea-b24f-e37c7a932233)
+
+![Screenshot 2026-12-02 112819](https://github.com/user-attachments/assets/791a3b76-aca1-4023-9fa5-03b0c5d26fb9)
+
+![Screenshot 2026-12-02 112830](https://github.com/user-attachments/assets/ccd2b3bb-caf3-47fe-a950-40caed91c31c)
+
+![vscode_test](https://github.com/user-attachments/assets/ef6644da-210c-4c80-8d6a-e350586a7cfc)
+
+#### Fase 5. Pruebas con Docker
+
+![term_test](https://github.com/user-attachments/assets/bda7f7bb-776c-459d-81c2-a8587be91200)
+
+![term_test2](https://github.com/user-attachments/assets/b8f2ef06-b105-48ed-b9fe-197f45f0cd72)
+
+![term_test3](https://github.com/user-attachments/assets/d32cb017-5a7b-4bd4-801b-7296cce39261)
 
 ## Referencias
 
